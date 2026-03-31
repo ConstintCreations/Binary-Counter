@@ -21,3 +21,7 @@ A CD4020 binary counter recieves the clock signal and increments the counter whi
 ## PCB
 
 ![PCB Image](attachments/Binary-Counter-PCB.png)
+
+## KiCanvas
+
+See it [here](https://kicanvas.org/?repo=https%3A%2F%2Fgithub.com%2FConstintCreations%2FBinary-Counter%2Fblob%2Fmain%2Fsrc%2Fkicad%2FRH3-ICs.kicad_pro)!
